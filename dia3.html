@@ -12,10 +12,30 @@
 <style>
 
 
-.col-sm-12{
+.col-sm-12, .col-sm-6{
 height: 300px;
 }
 
+.imagen1, .imagen2{
+width: 100%;
+height: 100%;
+}
+
+#dos{
+background-image:url(my_img/logo/html5.jpg);
+background-repeat: no-repeat;
+background-size: contain;
+background-position:center center;
+height: 300px;
+}
+
+.html{
+padding:25px;
+padding-top:45px;
+text-align: justify;
+font-size: calc(1.48rem - 5%);
+
+}
 
 
 
@@ -29,8 +49,21 @@ height: 300px;
 <div class="container-fluid p-5 bg-info text-center text-white"><h1> ESTRUCTURA DIVISIONES BOOTSTRAP </h1></div>
 <div class="container mt-5">
 	<div class="row text-center">
-		<h1>col-sm-12</h1>
-		<div class="col-sm-12 bg-danger"></div>
+		 <h1>col-sm-12</h1>
+		<div class="col-sm-12">
+		 <img class="imagen1" src="my_img/web.jpg">
+		</div>
+	</div>
+
+	<div class="row mt-5 text-center">
+		 <h1>col-sm-6</h1>
+		<div class="col-sm-6"id="dos">
+		</div>
+		<div class="col-sm-6"id="tres">
+		 <span class="html">HTML5 (HyperText Markup Language, versión 5) es la quinta revisión importante del lenguaje básico de la World Wide Web, HTML. HTML5 específica dos variantes de sintaxis para HTML: una «clásica», HTML (text/html), y una variante XHTML conocida como sintaxis XHTML5 que deberá servirse con sintaxis XML (application/xhtml+xml).[1][2] Esta es la primera vez que HTML y XHTML se han desarrollado en paralelo. La versión definitiva de la quinta revisión del estándar se publicó en octubre de 2014.
+		 </span>
+		</div>
+
 	</div>
 
 </div>
