@@ -1,7 +1,6 @@
 div {
 	width: 200px;
 	height: 200px;
-	background-color: red;
 	position: absolute;
 
 }
@@ -122,6 +121,22 @@ div {
 	background-color: lightpink;
 	top: 600px;
 	
+}
+
+.siete:hover{
+	top: 200px;
+	left: 200px;
+	height: 600px;
+	width: 600px;
+	transition: all 2s;
+	background-color: palegoldenrod;
+	transform: rotateZ(-180deg);
+	z-index: 2;
+	border: 20px dotted white;
+	border-radius: 200px;
+	opacity: 60%;
+	
+
 }
 .ocho{
 	left: 400px;
