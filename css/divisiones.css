@@ -8,7 +8,7 @@ div {
 
 .uno{
 	left: 200px;
-	background-color: yellow;
+	background-color: lightcoral;
 	top: 200px;
 
 }
@@ -24,7 +24,7 @@ div {
 
 .dos{
 	left: 400px;
-	background-color: blue;
+	background-color: lightgreen;
 	top: 200px;
 	
 }
@@ -39,7 +39,7 @@ div {
 
 .tres{
 	left: 600px;
-	background-color: green;
+	background-color: paleturquoise;
 	top: 200px;
 	
 }
@@ -57,7 +57,7 @@ div {
 }
 .cuatro{
 	left: 200px;
-	background-color: red;
+	background-color: lightsalmon;
 	top: 400px;
 	
 }
@@ -81,12 +81,42 @@ div {
 	top: 400px;
 	
 }
+.cinco:hover{
+	top: 200px;
+	left: 200px;
+	height: 600px;
+	width: 600px;
+	transition: all 5s;
+	transform: rotateZ(180deg);
+	background-image: url(../my_img/fondo.jpg);
+	background-size: cover;
+	background-repeat: no-repeat ;
+	background-position: center;
+	z-index: 2;
+	
+
+}
 .seis{
 	left: 600px;
 	background-color: pink;
 	top: 400px;
-	
+	animation-name: color;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
+	animation-delay: 0.5s ;
+
 }
+
+@keyframes color{
+
+	16.5%{background-color:palevioletred;};
+	33%{background-color:lightskyblue;};
+	49.5%{background-color:skyblue;};
+	66%{background-color:deeppink;};
+	82.5%{background-color:lightcoral;};
+	99%{background-color:lightseagreen;};
+}
+
 .siete{
 	left: 200px;
 	background-color: lightpink;
