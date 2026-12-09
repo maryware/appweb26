@@ -12,6 +12,16 @@ div {
 	top: 200px;
 
 }
+.uno:hover{
+	width: 600px;
+	transition: width 2s ;
+	z-index: 2;
+	background-image: url(../my_img/logo/html5.jpg);
+	background-size: contain;
+	background-repeat: no-repeat ;
+	background-position: center;
+}
+
 .dos{
 	left: 400px;
 	background-color: blue;
@@ -19,9 +29,62 @@ div {
 	
 }
 
+.dos:hover{
+	left: 200px;
+	width: 600px;
+	transition: all 2s;
+	background-color: blueviolet;
+	z-index: 2;
+}
+
 .tres{
 	left: 600px;
 	background-color: green;
 	top: 200px;
+	
+}
+
+.tres:hover{
+	left: 200px;
+	width: 600px;
+	transition: all 2s;
+	background-color: hotpink;
+	z-index: 2;
+
+}
+.cuatro{
+	left: 200px;
+	background-color: red;
+	top: 400px;
+	
+}
+.cinco{
+	left: 400px;
+	background-color: white;
+	top: 400px;
+	
+}
+.seis{
+	left: 600px;
+	background-color: pink;
+	top: 400px;
+	
+}
+.siete{
+	left: 200px;
+	background-color: lightpink;
+	top: 600px;
+	
+}
+.ocho{
+	left: 400px;
+	background-color: black;
+	top: 600px;
+	
+}
+.nueve{
+	left: 600px;
+	background-color: grey;
+	top: 600px;
 	
 }
