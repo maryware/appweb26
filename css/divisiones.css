@@ -50,7 +50,10 @@ div {
 	transition: all 2s;
 	background-color: hotpink;
 	z-index: 2;
-
+	background-image: url(../my_img/logo/css3.jpg);
+	background-size: contain;
+	background-repeat: no-repeat ;
+	background-position: center;
 }
 .cuatro{
 	left: 200px;
@@ -58,6 +61,20 @@ div {
 	top: 400px;
 	
 }
+
+.cuatro:hover{
+	top: 200px;
+	height: 600px;
+	transition: all 2s;
+	background-color: black;
+	z-index: 2;
+	background-image: url(../my_img/logo/javascript.jpg);
+	background-size: contain;
+	background-repeat: no-repeat ;
+	background-position: center;
+
+}
+
 .cinco{
 	left: 400px;
 	background-color: white;
