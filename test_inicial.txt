@@ -1,0 +1,20 @@
+1) B si
+2) a no
+3) c si
+4) b si
+5) d no
+6) b no
+7) b si
+8) c si
+9) a no
+10) b 
+11) c
+12) c
+13) c
+14) d
+15) b
+16) c
+17) b
+18) a
+19) b
+20) d

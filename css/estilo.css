@@ -19,3 +19,8 @@ h1{
 	filter: brightness(1.2);
 
 }
+
+#portada:hover{
+	filter: saturate(1.2) brightness(1.8);
+	transition: all 0.5s ease-out;
+}
