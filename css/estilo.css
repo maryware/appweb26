@@ -1,0 +1,21 @@
+.logo{
+	width: 300px;
+	height: auto;
+	float: left;
+}
+
+h1{
+	font-family: Quicksand;
+	color: #1b9dd9;
+
+}
+
+#portada{
+	background-image: url(../my_img/portada.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 200px;
+	filter: brightness(1.2);
+
+}
