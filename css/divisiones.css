@@ -1,0 +1,27 @@
+div {
+	width: 200px;
+	height: 200px;
+	background-color: red;
+	position: absolute;
+
+}
+
+.uno{
+	left: 200px;
+	background-color: yellow;
+	top: 200px;
+
+}
+.dos{
+	left: 400px;
+	background-color: blue;
+	top: 200px;
+	
+}
+
+.tres{
+	left: 600px;
+	background-color: green;
+	top: 200px;
+	
+}
