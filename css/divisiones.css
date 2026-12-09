@@ -144,9 +144,91 @@ div {
 	top: 600px;
 	
 }
+
+.ocho:hover{
+	top: 200px;
+	height: 600px;
+	transition: all 2s;
+	background-color: paleturquoise;
+	z-index: 2;
+
+}
 .nueve{
 	left: 600px;
 	background-color: grey;
 	top: 600px;
+	animation-name: desplazar;
+	animation-duration: 6s;
+	animation-iteration-count: infinite;
+	animation-delay: 0.5s ;
+	z-index: 2;
+
 	
+}
+
+@keyframes desplazar{
+	12.5%{
+		background-image: url(../my_img/avatars/maria.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 400px;
+		left: 600px;
+	}
+	25%{
+		background-image: url(../my_img/avatars/danil.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 200px;
+		left: 600px;
+	}
+	32.5%{
+		background-image: url(../my_img/avatars/jasper.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 200px;
+		left: 400px;
+	}
+	50%{
+		background-image: url(../my_img/avatars/merlin.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 200px;
+		left: 200px;
+	}
+	62.5%{
+		background-image: url(../my_img/avatars/walid.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 400px;
+		left: 200px;
+	}
+	75%{
+		background-image: url(../my_img/avatars/scheneider.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 600px;
+		left: 200px;
+	}
+	82.55%{
+		background-image: url(../my_img/avatars/ruben.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 600px;
+		left: 400px;
+	}
+	100%{
+		background-image: url(../my_img/avatars/fatin.jpg); 
+		background-size: cover;
+		background-repeat: no-repeat ;
+		background-position: center;
+		top: 600px;
+		left: 600px;
+	}
 }
