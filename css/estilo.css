@@ -4,10 +4,14 @@
 	float: left;
 }
 
-h1{
+h1, h6{
 	font-family: Quicksand;
 	color: #1b9dd9;
 
+}
+
+h6{
+	font-size: calc(1.48rem - 5%);
 }
 
 #portada{
@@ -24,3 +28,56 @@ h1{
 	filter: saturate(1.2) brightness(1.8);
 	transition: all 0.5s ease-out;
 }
+
+#anuncio{
+	background-image: url(../my_img/centro.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	filter: brightness(1.2);
+}
+
+.row [class*="curso-"]{
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	height: 300px;
+
+}
+
+.curso-1{
+	background-image: url(../my_img/curso1.jpg);
+}
+
+.curso-2{
+	background-image: url(../my_img/curso2.jpg);
+}
+
+.texto{
+	text-align: justify-all;
+	min-height: 60px;
+	width: 100%;
+	background-color: #555;
+	cursor: pointer;
+}
+
+.descripcion1{
+	display: none;
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 600;
+	margin: auto;
+	width: 33%;
+	background-color: rgba(0, 0, 0, 0.6);
+	min-height: 500px;
+	border-radius: 25px;
+	border: 1px solid white;
+	box-shadow: 5px 5px 8px black;
+	color: white;
+	padding: 25px;
+	text-align: justify;
+
+}
+
