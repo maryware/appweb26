@@ -1,0 +1,34 @@
+p{
+	color: blueviolet !important;
+}
+
+.container{
+	height: 500px;
+}
+/*para pantallas desde 400px*/
+
+@media (min-width: 400px){
+
+	.container{
+		background-color: pink;
+	}
+}
+/*para pantallas desde 768px*/
+
+@media (min-width: 768px){
+
+	.container{
+		background-color: lightblue;
+	}
+}
+/*para pantallas desde 1200px*/
+
+@media (min-width: 1200px){
+
+	.container{
+		background-image: url(../my_img/imagen2.jpg);
+		background-position: center center;
+		background-size: contain;
+		height: 500px;
+	}
+}
