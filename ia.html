@@ -171,7 +171,7 @@
 		}
 
 		.active {
-		  background-color: #04AA6D;
+		  background-color: #212529;
 		  color: white;
 		}
 
@@ -216,13 +216,13 @@
 		}
 		
 		.publi .animar {
-    display: inline-block;
-    animation: saltoGiro 2s ease-in-out infinite;
-}
+		    display: inline-block;
+		    animation: saltoGiro 2s ease-in-out infinite;
+		}
 
-.publi .animar:nth-of-type(2) {
-    animation-delay: 0.4s;
-}
+		.publi .animar:nth-of-type(2) {
+		    animation-delay: 0.4s;
+		}
 
 @keyframes saltoGiro {
     0%, 100% {
@@ -250,7 +250,7 @@
 </head>
 <body>
 	<header id="up">
-		<div class="container-fluid bg-dark text-light d-flex">
+		<div class="container-fluid bg-dark text-light ">
 			<a href="ia.html">
 				<img class="logo" src="my_img/jap.png" >
 			</a>
@@ -266,7 +266,7 @@
 			</ul>
 			<!-- menu mobile -->
 			<div class="topnav">
-			  	<a href="#home" class="active">Logo</a>
+			  	<a href="#home" class="active">MENU</a>
 			  	<div id="myLinks">
 			    	<a href="#s1">STREETS</a>
 					<a href="#s2">NEKO</a>
@@ -416,6 +416,17 @@
 	<footer class=" bg-dark text-light text-center py-4">
 		<p class="cop">© 2026 Todos los derechos reservados</p>
 	</footer>
+
+	<script>
+function myFunction() {
+  var x = document.getElementById("myLinks");
+  if (x.style.display === "block") {
+    x.style.display = "none";
+  } else {
+    x.style.display = "block";
+  }
+}
+</script>
 
 </body>
 </html>
