@@ -93,9 +93,14 @@
 		.logo{
 			width: 8%;
 			padding: 0.8%;
+			display: none;
+		}
+		.logo2{
+			width: 8%;
+			padding: 0.8%;
 		}
 
-		.logo:hover{
+		.logo, .logo2:hover{
 			scale: 1.2;
 			transition: all 0.5s;
 
@@ -109,6 +114,10 @@
 			object-fit: cover;
 			object-position: center;
 
+		}
+
+		.container{
+			padding-top: 10%;
 		}
 
 		.galeria img:hover{
@@ -162,12 +171,12 @@
 		  display: block;
 		  position: absolute;
 		  right: 0;
-		  top: 0;
+		  top: 8px;
 		}
 
 		.topnav a:hover {
-		  background-color: #ddd;
-		  color: black;
+		  background-color: #212529;
+		  color: hotpink;
 		}
 
 		.active {
@@ -186,8 +195,14 @@
 
 		}
 
+
+
 		#publi:hover{
 			filter: grayscale(1) invert();
+		}
+
+		#header{
+			position: fixed;
 		}
 
 		@media(min-width: 480px) {
@@ -203,7 +218,7 @@
 		}
 
 		@media(min-width: 650px){
-			.menu{
+			.logo , .menu{
 				display: block;
 			}
 		}
@@ -250,7 +265,7 @@
 </head>
 <body>
 	<header id="up">
-		<div class="container-fluid bg-dark text-light ">
+		<div class="container-fluid bg-dark text-light " id="header">
 			<a href="ia.html">
 				<img class="logo" src="my_img/jap.png" >
 			</a>
@@ -266,7 +281,7 @@
 			</ul>
 			<!-- menu mobile -->
 			<div class="topnav">
-			  	<a href="#home" class="active">MENU</a>
+			  	<a href="#home" class="active"><img src="my_img/jap.png" class="logo2"></a>
 			  	<div id="myLinks">
 			    	<a href="#s1">STREETS</a>
 					<a href="#s2">NEKO</a>
