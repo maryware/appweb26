@@ -62,7 +62,7 @@
 
 		.menu li{
 			display: inline;
-			padding: 3px 4px ;
+			padding: 1px;
 			
 
 		}
@@ -73,10 +73,10 @@
 
 		.menu li a{
 			text-decoration: none;
-			padding: 3px 15px;
+			padding: 4px 10px;
 			color: #f9a9e3;
 			font-family: VT323;
-			font-size: calc(1.6rem - 5%);
+			font-size: calc(1.3rem - 5%);
 			border: 0.5px solid ;
 			border-color: #d1c3fb;
 			border-radius: 5px;
@@ -116,7 +116,7 @@
 
 		}
 
-		.container{
+		#s1{
 			padding-top: 10%;
 		}
 
@@ -183,6 +183,9 @@
 		  background-color: #212529;
 		  color: white;
 		}
+		.fa{
+			padding-right: 10px;
+		}
 
 
 		#publi{
@@ -207,6 +210,7 @@
 
 		#header{
 			position: fixed;
+			display: block ruby;
 		}
 
 		@media(min-width: 480px) {
@@ -222,7 +226,12 @@
 		}
 
 		@media(min-width: 650px){
-			.logo , .menu{
+			.logo {
+				display: block;
+				width: 100px;
+			  padding: 3%;
+			}
+			.menu{
 				display: block;
 			}
 		}
@@ -230,16 +239,33 @@
 		@media(min-width: 780px){
 			.menu{
 				display: block;
-				margin-top: 25p;
+			}
+			.logo {
+			  width: 85px;
+			  padding: 15px;
 			}
 		}
 
-		@media(max-width: 808px){
+		@media(max-width: 1208px){
+			.menu{
+				padding-top: 2%;
+			}
 			.menu li a{
 				font-size: calc(1rem - 5%);
 				padding: 0px 2px;
 			}
 		}
+
+		@media(min-width: 1200px){
+			.menu{
+				display: block;
+			}
+			.logo {
+			  width: 90px;
+			  padding: 15px;
+			}
+		}
+
 		
 		.publi .animar {
 		    display: inline-block;
@@ -249,6 +275,7 @@
 		.publi .animar:nth-of-type(2) {
 		    animation-delay: 0.4s;
 		}
+
 
 @keyframes saltoGiro {
     0%, 100% {
@@ -286,20 +313,28 @@
 					<li><a href="#s2">NEKO</a></li>
 						<li><a href="#s3">ANIME / MANGA</a></li>
 							<li><a href="#s4">RURAL</a></li>
-								<li><a href="#s5">Section5</a></li>
-									<li><a href="#s6">Section6</a></li>
+								<li><a href="#s5">FOOD</a></li>
+									<li><a href="#s6">VIDEOGAMES</a></li>
+										<li><a href="#s7">CONTACT</a></li>
 
 			</ul>
 			<!-- menu mobile -->
 			<div class="topnav">
 			  	<a href="#home" class="active"><img src="my_img/jap.png" class="logo2"></a>
 			  	<div id="myLinks">
-			    	<a href="#s1">STREETS</a>
-					<a href="#s2">NEKO</a>
-					<a href="#s3">ANIME / MANGA</a>
-					<a href="#s4">RURAL</a>
-					<a href="#s5">Section5</a>
-					<a href="#s6">Section6</a>
+			    	<a href="#s1" onclick="myFunction()"><i class="fa fa-map-signs" aria-hidden="true"></i>
+					STREETS</a>
+					<a href="#s2" onclick="myFunction()"><i class="fa fa-paw" aria-hidden="true"></i>
+					NEKO</a>
+					<a href="#s3" onclick="myFunction()"><i class="fa fa-star" aria-hidden="true"></i>
+					ANIME / MANGA</a>
+					<a href="#s4" onclick="myFunction()"><i class="fa fa-tree" aria-hidden="true"></i>
+					RURAL</a>
+					<a href="#s5" onclick="myFunction()"><i class="fa fa-cutlery" aria-hidden="true"></i>
+					FOOD</a>
+					<a href="#s6" onclick="myFunction()"><i class="fa fa-gamepad" aria-hidden="true"></i>
+					VIDEOGAMES</a>
+					<a href="#s7" onclick="myFunction()"><i class="fa fa-map" aria-hidden="true"></i>
 
 			  	</div>
 			  	<a href="javascript:void(0);" class="icon" onclick="myFunction()">
@@ -311,7 +346,7 @@
 	<main>
 		<section id="s1">
 			<div class="container">
-				<h3 class="titulos1"><b>STREETS OF JAPAN   (❁´◡`❁)</b></h3>
+				<h3 class="titulos1"><b>STREETS</b></h3>
 
 				<div class="row g-4 galeria">
 
@@ -331,7 +366,7 @@
 
 		<section id="s2">
 			<div class="container">
-				<h3 class="titulos1"><b>CATS OF JAPAN   ฅ^•ﻌ•^ฅ</b></h3>
+				<h3 class="titulos1"><b>CATS</b></h3>
 
 				<div class="row g-4 galeria">
 
@@ -401,39 +436,55 @@
 		<section id="s5">
 
 			<div class="container">
-				<h3 class="titulos1"><b>STREETS OF JAPAN</b></h3>
+				<h3 class="titulos1"><b>FOOD</b></h3>
 
 				<div class="row g-4 galeria">
 
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1773048418494-1fa34a6616f2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+						<img src="https://images.unsplash.com/photo-1758559094850-3715844db608?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
 					</div>
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1606254114671-a72acb28e564?q=80&w=1718&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+						<img src="https://images.unsplash.com/photo-1614563637806-1d0e645e0940?q=80&w=1546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
 					</div>
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1732630480635-7d434fe1f51c?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+						<img src="https://images.unsplash.com/photo-1705087992189-d2f099dad7e3?q=80&w=936&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
 					</div>
 
 				</div>
 			</div>
 		</section>
-		<section id="s6" style="margin-bottom: 200px;">
+		<section id="s6">
 			<div class="container">
-				<h3 class="titulos1"><b>STREETS OF JAPAN</b></h3>
+				<h3 class="titulos1"><b>VIDEOGAMES</b></h3>
 
 				<div class="row g-4 galeria">
 
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1773048418494-1fa34a6616f2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+						<img src="https://images.unsplash.com/photo-1508272849285-ec94ff3855e2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
 					</div>
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1606254114671-a72acb28e564?q=80&w=1718&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+						<img src="https://images.unsplash.com/photo-1655538291845-53d8c7dccc53?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
 					</div>
 					<div class="col-md-4">
-						<img src="https://images.unsplash.com/photo-1732630480635-7d434fe1f51c?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+						<img src="https://images.unsplash.com/photo-1612404806601-891ab0849ed2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
 					</div>
 
+				</div>
+			</div>
+		</section>
+		<section id="s7" style="margin-bottom: 200px;">
+			<div class="container">
+				<h3 class="titulos1"><b>CONTACT</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-6">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3005.392769864018!2d1.2778690767338234!3d41.12595101216988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a3fd2e9847257b%3A0xa5b62dae710bf54d!2sCentre%20d'Innovaci%C3%B3%20i%20Formaci%C3%B3%20Ocupacional%20(CIFO)%20de%20Tarragona!5e0!3m2!1ses!2ses!4v1797329576851!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="border-radius: 15px;"></iframe>
+					</div>
+					<div class="col-md-6">
+						<iframe src="https://www.google.com/maps/embed?pb=!4v1797329849898!6m8!1m7!1s_NcggIPgCvYcdaMjhGSe3w!2m2!1d41.12512969305067!2d1.280397540629374!3f347.27796372631263!4f2.777486371231248!5f0.7820865974627469" width="100%" height="300" style="border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+					</div>
+				
 				</div>
 			</div>
 		</section>
