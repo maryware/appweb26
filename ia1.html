@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+  	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Anta&family=Dongle&family=Honk:MORF@15&family=Jersey+10&family=Quicksand:wght@300..700&family=Shippori+Antique+B1&family=VT323&display=swap" rel="stylesheet">
+
+
+	<title>My AI page</title>
+
+	<style type="text/css">
+
+		h4{
+			font-family: VT323;
+			color: #f9a9e3;
+			font-size: calc(1.6rem - 5%);
+		}
+
+		h3{
+			font-family: VT323;
+			font-size: calc(2.6rem - 5%);
+			color:black;
+			text-align: center;
+			padding-bottom: 3%;
+		}
+
+		body{
+			background-color: #fae0f7ed;
+		}
+
+		section{
+			padding: 60px;
+			scroll-margin-top: 70px ;
+		}
+
+		section:nth-child(odd){
+			background-color: #cfd1eb;
+		}
+
+
+		footer{
+			position: fixed;
+			width: 100%;
+			min-height: 100px;
+			bottom: 0;
+
+		}
+
+		.menu{
+			list-style-type: none;
+			float: right;
+			padding-top:1%;
+			display: none;
+
+
+		}
+
+		.menu li{
+			display: inline;
+			padding: 1px;
+			
+
+		}
+
+		.menu li:hover{
+			
+		}
+
+		.menu li a{
+			text-decoration: none;
+			padding: 4px 10px;
+			color: #f9a9e3;
+			font-family: VT323;
+			font-size: calc(1.15rem - 5%);
+			border: 0.5px solid ;
+			border-color: #d1c3fb;
+			border-radius: 5px;
+			align-items: normal;
+			display: inline-grid;
+			transition: color 0.3s, transform 0.3s;
+		}
+
+		.menu li a:hover{
+			color: hotpink;
+			transform: scale(1.1);
+		}
+
+		.logo{
+			width: 8%;
+			padding: 1%;
+			display: none;
+		}
+		.logo2{
+			width: 8%;
+			padding: 0.8%;
+		}
+
+		.logo, .logo2:hover{
+			scale: 1.2;
+			transition: all 0.5s;
+
+		}
+
+		.galeria img{
+			width: 100%;
+			height: 250px;
+			border-radius: 15px;
+			transition: all 0.5s;
+			object-fit: cover;
+			object-position: center;
+
+		}
+
+		#s1{
+			padding-top: 10%;
+		}
+
+		.galeria img:hover{
+			scale: 1.06;
+			filter: saturate(3);
+		}
+
+		.publi{
+			font-family: Quicksand;
+			color: white;
+			text-align: center;
+			font-size: calc(3rem - 5%);
+		}
+
+		.top{
+			width: 60px;
+			height: 60px;
+			position: fixed;
+			right: 25px;
+			bottom: 120px;
+			filter: brightness(1.5);
+		}
+
+		.top:hover{
+			scale: 1.05;
+			: 2px 2px 2px 4px darkblue;
+		}
+
+		/*´css menu mobile*/
+		.topnav {
+		  overflow: hidden;
+		  background-color: #212529;
+		  position: relative;
+		  display: none;
+		}
+
+		.topnav #myLinks {
+		  display: none;
+		}
+
+		.topnav a {
+		  color: white;
+		  padding: 14px 16px;
+		  text-decoration: none;
+		  font-size: 17px;
+		  display: block;
+		}
+
+		.topnav a.icon {
+		  background: #212529;
+		  display: block;
+		  position: absolute;
+		  right: 0;
+		  top: 8px;
+		}
+
+		.topnav a:hover {
+		  background-color: black;
+		  color: hotpink;
+		}
+
+		.active {
+		  background-color: #212529;
+		  color: white;
+		}
+		.fa{
+			padding-right: 10px;
+		}
+
+
+		#publi{
+			background-image: url(my_img/imagen3.jpg);
+			background-size: contain;
+			background-position: center;
+			height: 300px;
+			background-attachment: fixed;
+			display: none;
+
+		}
+
+		#myLinks{
+			text-align: right;
+		}
+
+
+
+		#publi:hover{
+			filter: grayscale(1) invert();
+		}
+
+		#header{
+			position: fixed;
+			display: block ruby;
+		}
+
+		@media(min-width: 480px) {
+			#publi{
+				display: block;
+			}
+		}
+
+		@media(max-width: 650px){
+			.topnav{
+				display: block;
+
+			}
+			#s1{
+				padding-top: 18%;
+			}
+		}
+
+		@media(min-width: 650px){
+			.logo {
+				display: block;
+				width: 100px;
+			  padding: 3%;
+			}
+			.menu{
+				display: block;
+			}
+		}
+
+		@media(min-width: 780px){
+			.menu{
+				display: block;
+			}
+			.logo {
+			  width: 85px;
+			  padding: 15px;
+			}
+		}
+
+		@media(max-width: 1208px){
+			.menu{
+				padding-top: 2%;
+			}
+			.menu li a{
+				font-size: calc(1rem - 5%);
+				padding: 0px 2px;
+			}
+		}
+
+		@media(min-width: 1200px){
+			.menu{
+				display: block;
+			}
+			.logo {
+			  width: 90px;
+			  padding: 15px;
+			}
+		}
+
+		
+		.publi .animar {
+		    display: inline-block;
+		    animation: saltoGiro 2s ease-in-out infinite;
+		}
+
+		.publi .animar:nth-of-type(2) {
+		    animation-delay: 0.4s;
+		}
+
+
+@keyframes saltoGiro {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg) rotateY(0deg);
+    }
+
+    20% {
+        transform: translateY(-20px) rotate(15deg) rotateY(0deg);
+    }
+
+    40% {
+        transform: translateY(0) rotate(0deg) rotateY(180deg);
+    }
+
+    60% {
+        transform: translateY(-10px) rotate(-15deg) rotateY(360deg);
+    }
+
+    80% {
+        transform: translateY(0) rotate(0deg) rotateY(360deg);
+    }
+}
+
+
+        /* TEMAS: claro (predeterminado) y oscuro */
+        :root {
+            --fondo: #fae0f7ed;
+            --seccion: #cfd1eb;
+            --texto: #242033;
+            --titulos: #171522;
+            --acento: #f9a9e3;
+            --borde-menu: #d1c3fb;
+            --barra: #212529;
+            --texto-barra: #ffffff;
+        }
+
+        body[data-theme="dark"] {
+            --fondo: #151322;
+            --seccion: #211d35;
+            --texto: #eee9fa;
+            --titulos: #f5eaff;
+            --acento: #ff8cde;
+            --borde-menu: #76558f;
+            --barra: #100e1b;
+            --texto-barra: #f8efff;
+        }
+
+        body { background-color: var(--fondo); color: var(--texto); transition: background-color .3s, color .3s; }
+        section:nth-child(odd) { background-color: var(--seccion); transition: background-color .3s; }
+        h3 { color: var(--titulos); transition: color .3s; }
+        .menu li a { color: var(--acento); border-color: var(--borde-menu); }
+        .menu li a:hover { color: hotpink; }
+        #header, footer { background-color: var(--barra) !important; color: var(--texto-barra) !important; transition: background-color .3s, color .3s; }
+        .topnav, .topnav a.icon, .active { background-color: var(--barra); }
+        .topnav a { color: var(--texto-barra); }
+        .topnav a:hover {  color: var(--acento); }
+        .theme-toggle {
+            border: 1px solid var(--acento);
+            border-radius: 20px;
+            background: transparent;
+            color: var(--acento);
+            padding: 6px 12px;
+            font-family: VT323;
+            font-size: 1.15rem;
+            cursor: pointer;
+            transition: all .25s ease;
+        }
+        .theme-toggle:hover { background: var(--acento); color: var(--barra); transform: scale(1.05); }
+        .menu .theme-toggle { margin-left: 8px; }
+        .mobile-theme { display: none; }
+        @media (max-width: 650px) {
+            .mobile-theme { display: inline-block; position: absolute; top: 17px; right: 60px; }
+        }
+
+	</style>
+</head>
+<body>
+	<header id="up">
+		<div class="container-fluid bg-dark text-light " id="header">
+			<a href="ia1.html">
+				<img class="logo" src="my_img/jap.png" >
+			</a>
+			<!-- menu desktop-->
+			<ul class="menu">
+				<li><a href="#s1">STREETS</a></li>
+					<li><a href="#s2">NEKO</a></li>
+						<li><a href="#s3">ANIME / MANGA</a></li>
+							<li><a href="#s4">RURAL</a></li>
+								<li><a href="#s5">FOOD</a></li>
+									<li><a href="#s6">VIDEOGAMES</a></li>
+										<li><a href="#s7">CONTACT</a></li>
+									<li><button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Cambiar tema">☾ OSCURO</button></li>
+
+			</ul>
+			<!-- menu mobile -->
+			<div class="topnav">
+			  	<a href="#home" class="active"><img src="my_img/jap.png" class="logo2"></a>
+			  	<div id="myLinks">
+			    	<a href="#s1" onclick="myFunction()"><i class="fa fa-map-signs" aria-hidden="true"></i>
+					STREETS</a>
+					<a href="#s2" onclick="myFunction()"><i class="fa fa-paw" aria-hidden="true"></i>
+					NEKO</a>
+					<a href="#s3" onclick="myFunction()"><i class="fa fa-star" aria-hidden="true"></i>
+					ANIME / MANGA</a>
+					<a href="#s4" onclick="myFunction()"><i class="fa fa-tree" aria-hidden="true"></i>
+					RURAL</a>
+					<a href="#s5" onclick="myFunction()"><i class="fa fa-cutlery" aria-hidden="true"></i>
+					FOOD</a>
+					<a href="#s6" onclick="myFunction()"><i class="fa fa-gamepad" aria-hidden="true"></i>
+					VIDEOGAMES</a>
+					<a href="#s7" onclick="myFunction()"><i class="fa fa-map" aria-hidden="true"></i>CONTACT</a>
+
+			  	</div>
+			  	<button type="button" class="theme-toggle mobile-theme" onclick="toggleTheme()" aria-label="Cambiar tema">☾</button>
+			  	<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+			    	<i class="fa fa-home"></i>
+			  	</a>
+			</div>
+		</div>
+	</header>
+	<main>
+		<section id="s1">
+			<div class="container">
+				<h3 class="titulos1"><b>STREETS</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1773048418494-1fa34a6616f2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1606254114671-a72acb28e564?q=80&w=1718&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1732630480635-7d434fe1f51c?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+		<section id="s2">
+			<div class="container">
+				<h3 class="titulos1"><b>CATS</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1794224526539-499585aa7e7d?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1794224526394-c7ccaf808647?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1752139104324-bf6ebd50beb8?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+		<section id="s3">
+			<div class="container">
+				<h3 class="titulos1"><b>ANIME / MANGA</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1601639426179-45168809390a?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1777730039611-32d00eec83a4?q=80&w=952&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+		<section id="s4">
+			<div class="container">
+				<h3 class="titulos1"><b>RURAL</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://plus.unsplash.com/premium_photo-1661964177687-57387c2cbd14?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1615305828049-b51220eb0653?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1670736498426-6fdf271419ef?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+
+
+		<div class="container-fluid mt-5" id="publi">
+    		<h1 class="publi">
+    	    <span class="animar">K</span>IMONOS
+        	<span class="animar">R</span>IGI<span class="animar">N</span>ALES
+    		</h1>
+		</div>
+
+
+
+		<section id="s5">
+
+			<div class="container">
+				<h3 class="titulos1"><b>FOOD</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1758559094850-3715844db608?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1614563637806-1d0e645e0940?q=80&w=1546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1705087992189-d2f099dad7e3?q=80&w=936&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+		<section id="s6">
+			<div class="container">
+				<h3 class="titulos1"><b>VIDEOGAMES</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1508272849285-ec94ff3855e2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1655538291845-53d8c7dccc53?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid2">
+					</div>
+					<div class="col-md-4">
+						<img src="https://images.unsplash.com/photo-1612404806601-891ab0849ed2?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="imgfluid3">
+					</div>
+
+				</div>
+			</div>
+		</section>
+		<section id="s7" style="margin-bottom: 200px;">
+			<div class="container">
+				<h3 class="titulos1"><b>CONTACT</b></h3>
+
+				<div class="row g-4 galeria">
+
+					<div class="col-md-6">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3005.392769864018!2d1.2778690767338234!3d41.12595101216988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a3fd2e9847257b%3A0xa5b62dae710bf54d!2sCentre%20d'Innovaci%C3%B3%20i%20Formaci%C3%B3%20Ocupacional%20(CIFO)%20de%20Tarragona!5e0!3m2!1ses!2ses!4v1797329576851!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="border-radius: 15px;"></iframe>
+					</div>
+					<div class="col-md-6">
+						<iframe src="https://www.google.com/maps/embed?pb=!4v1797329849898!6m8!1m7!1s_NcggIPgCvYcdaMjhGSe3w!2m2!1d41.12512969305067!2d1.280397540629374!3f347.27796372631263!4f2.777486371231248!5f0.7820865974627469" width="100%" height="300" style="border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+					</div>
+				
+				</div>
+			</div>
+		</section>
+	</main>
+	<a href="#up"><img src="my_img/arrow.png" class="top"></a>
+	<footer class=" bg-dark text-light text-center py-4">
+		<p class="cop">© 2026 Todos los derechos reservados</p>
+	</footer>
+
+	<script>
+function myFunction() {
+  var x = document.getElementById("myLinks");
+  if (x.style.display === "block") {
+    x.style.display = "none";
+  } else {
+    x.style.display = "block";
+  }
+}
+
+function applyTheme(theme) {
+  document.body.setAttribute("data-theme", theme);
+  document.querySelectorAll(".theme-toggle").forEach(function(button) {
+    if (button.classList.contains("mobile-theme")) {
+      button.textContent = theme === "dark" ? "☀" : "☾";
+    } else {
+      button.textContent = theme === "dark" ? "☀ CLARO" : "☾ OSCURO";
+    }
+  });
+}
+
+function toggleTheme() {
+  var currentTheme = document.body.getAttribute("data-theme") || "light";
+  var newTheme = currentTheme === "dark" ? "light" : "dark";
+  applyTheme(newTheme);
+  localStorage.setItem("theme", newTheme);
+}
+
+// Recupera el tema elegido al volver a abrir la página.
+applyTheme(localStorage.getItem("theme") || "light");
+</script>
+
+</body>
+</html>
