@@ -12,13 +12,12 @@
 
 
 html, body{
-
-	/*background-color: #f5f5f5; /* no se va a apreciar */
-	margin: 0!important;
 	width: 100%;
 	height: 100%;
-	overflow: hidden;
+}
 
+body{
+	overflow: hidden;
 }
 
 section{
@@ -27,32 +26,125 @@ section{
 }
 
 h1{
-	font-family: Jost;
-	font-size: calc(1.2rem - 5%);
-	font-style: normal;
-	font-weight: 500;
+ 	color: white;
+  	text-shadow: 2px 4px 6px black;
+  	cursor: context-menu;
+  	font-size: clamp(0.18rem, 8vw, 1.48rem);
 }
 
-.snap-container{
-	width: 100vw;/*ancho de visualizacion de pantalla*/
-	height: 100vh;/*alto de visualizacion de pantalla*/
-	display: flex;/*adaptar columna a movil*/
-	flex-direction: column;/*direccion de flex*/
-	overflow-x: hidden;/*desbordamiento de scroll horizontal oculto*/
-	overflow-y: auto;/*desbordamiento de scroll vertical en auto*/
-	scroll-snap-type: y mandatory;/*tipo de movimiento en y (vertical)*/
-	scroll-behavior: smooth;/*forma en la que se desplaza el scroll*/
+/* CONTENIDOR PRINCIPAL */
+
+.snap-container {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    display: flex;
 }
 
-.seccio{
-	min-width: 100vw;
+
+.seccio {
+    position: relative;
+
+    min-width: 100vw;
+    height: 100vh;
+
+    flex-shrink: 0;
+    scroll-snap-align: start;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Jost;
+    font-size: 50px;
+
+    overflow: hidden;
+}
+
+.snap-intern {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-snap-type: y mandatory;
+}
+
+/* objetos internos de cada seccion*/
+
+.item{
+	width: 100%;
 	height: 100vh;
+	min-height: 80vh;
 	flex-shrink: 0;
-	scroll-snap-align: start ;
+	scroll-snap-align: start;
 	display: flex;
-	justify-content: center;
+	flex-direction: column;
 	align-items: center;
-	font-size: 20px;
-	font-family: Julius Sans One;
+	overflow: hidden;
+
 }
+
+.item span{
+    width: min(230px, 80vw);/*    */
+    margin: 0;
+    text-align: justify;
+    font-size: clamp(0.18rem, 8vw, 0.78rem);
+    color: black;
+    padding-top: 25px;
+    line-height: 16px;
+    display: block;
+}
+
+.seccio1{
+	background-color: lightpink;
+}
+
+.seccio2{
+	background-color: lightblue;
+	background-image: url(../my_img/gastronomia.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+
+.seccio3{
+	background-color: lightcoral;
+	background-image: url(../my_img/platja.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.seccio4{
+	background-color: lightcyan;
+	background-image: url(../my_img/port.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.seccio5{
+	background-color: lightgoldenrodyellow;
+	background-image: url(../my_img/cascantic.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.seccio6{
+	background-color: lightsalmon;
+	background-image: url(../my_img/events.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+
+
 
