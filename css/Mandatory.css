@@ -1,0 +1,10 @@
+.snap-container{
+	width: 100vw;/*ancho de visualizacion de pantalla*/
+	height: 100vh;/*alto de visualizacion de pantalla*/
+	display: flex;/*adaptar columna a movil*/
+	flex-direction: column;/*direccion de flex*/
+	overflow-x: hidden;/*desbordamiento de scroll horizontal oculto*/
+	overflow-y: auto;/*desbordamiento de scroll vertical en auto*/
+	scroll-snap-type: y mandatory;/*tipo de movimiento en y (vertical)*/
+	scroll-behavior: smooth;/*forma en la que se desplaza el scroll*/
+}
