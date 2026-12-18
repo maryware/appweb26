@@ -20,10 +20,7 @@ body{
 	overflow: hidden;
 }
 
-section{
-	padding: 60px;
-	scroll-margin-top: 70px;
-}
+
 
 h1{
  	color: white;
@@ -32,6 +29,18 @@ h1{
   	font-size: clamp(0.18rem, 8vw, 1.48rem);
 }
 
+span{
+	padding: 15px;
+	border-radius: 15px;
+	width: min(305px, 80vw)!important;
+}
+
+.item h5{
+	color: white ;
+	text-shadow: 2px 4px 6px black;
+  	cursor: context-menu;
+  	font-size: clamp(0.18rem, 8vw, 1.48rem);
+}
 /* CONTENIDOR PRINCIPAL */
 
 .snap-container {
@@ -72,6 +81,11 @@ h1{
     overflow-y: auto;
     overflow-x: hidden;
     scroll-snap-type: y mandatory;
+    margin-top: 50px;
+}
+
+.snap-intern > h1{
+	scroll-snap-align: start;
 }
 
 /* objetos internos de cada seccion*/
@@ -94,57 +108,186 @@ h1{
     margin: 0;
     text-align: justify;
     font-size: clamp(0.18rem, 8vw, 0.78rem);
-    color: black;
+    color: white;
     padding-top: 25px;
     line-height: 16px;
     display: block;
 }
 
+.item [class*="tgn-"],
+.item [class*="gas-"],
+.item [class*="pla-"],
+.item [class*="port-"],
+.item [class*="casc-"],
+.item [class*="libre-"]{
+
+border: 1px solid white;
+box-shadow: 3px 3px 8px black;
+width: min(300px, 60vw);
+height: min(300px, 60vh);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+filter: contrast(1.35) brightness(1.15);
+}
+
+
+.item [class*="tgn-"]:hover,
+.item [class*="gas-"]:hover,
+.item [class*="pla-"]:hover,
+.item [class*="port-"]:hover,
+.item [class*="casc-"]:hover,
+.item [class*="libre-"]:hover{
+
+	transform: scale(1.08);
+	transition: transform 0.5s ease;
+
+}
+
+
 .seccio1{
 	background-color: lightpink;
 }
 
-.seccio2{
-	background-color: lightblue;
+
+.kuula{
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 0;
+	transition: filter 0.5s ease, transform 0.5s ease;
+	filter: grayscale(2) contrast(2.0);
+}
+
+.link-back.kuula-logo{
+	display: none!important;
+}
+
+.contact-card{
+	display: none!important;
+	z-index: -2!important;
+}
+
+.contact-card .hidden-full, .fs{
+	display: none!important;
+}
+
+.seccio::before{
+	content: "";/*crea un contenedor vacio*/
+	position: absolute;
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	z-index: 0;
+	transition: filter 0.5s ease, transform 0.5s ease;
+	inset: -2px;
+}
+
+.titulo-seccio{
+	font-family: Jost;
+	font-size: clamp(0.18rem, 8vw, 1.48rem);
+	color: white;
+	background-color: black;
+	z-index: 1;
+	position: absolute;
+	left: 15px;
+
+}
+
+.seccio.intern-actiu::before{
+	filter: blur(10px);
+	transform: scale(1.00);
+}
+
+.seccio.kuula-actiu .kuula{
+	filter: blur(10px) grayscale(2) contrast(2.0);
+	transform: scale(1.05);
+}
+
+.seccio::after{
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 1;
+	pointer-events: none ;
+	transition: background 0.7s ease-out;
+}
+
+.seccio > h1,
+.seccio > .snap-intern{
+	position: absolute;
+	z-index: 2;
+	padding-left: 15px;
+}
+
+
+.seccio.inter-actiu{
+	background: rgba(0, 0, 0, 0.25);
+
+}
+
+.seccio2::before{
 	background-image: url(../my_img/gastronomia.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	height: 100vh;
 }
 
-
-.seccio3{
-	background-color: lightcoral;
+.seccio3::before{
 	background-image: url(../my_img/platja.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	height: 100vh;
+
 }
 
-.seccio4{
-	background-color: lightcyan;
+.seccio4::before{
 	background-image: url(../my_img/port.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	height: 100vh;
+
 }
 
-.seccio5{
-	background-color: lightgoldenrodyellow;
+.seccio5::before{
 	background-image: url(../my_img/cascantic.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	height: 100vh;
+
 }
 
-.seccio6{
-	background-color: lightsalmon;
+.seccio6::before{
 	background-image: url(../my_img/events.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+	height: 100vh;
+
+}
+
+.tgn-1{
+	background-image: url(../my_img/1900.jpg);
+
+
+}
+
+.tgn-2{
+	background-image: url(../my_img/1920.jpg);
+}
+
+.tgn-3{
+	background-image: url(../my_img/1950.jpg);
+}
+
+.tgn-4{
+	background-image: url(../my_img/1990.jpg);
+}
+
+.tgn-5{
+	background-image: url(../my_img/2000.jpg);
+}
+
+.span-tgn{
+	background: rgba(0, 0, 0, 0.22);
+	padding: 15px;
+	border-radius: 15px;
+	width: min(305px, 80vw)!important;
 }
 
 
-
-
+/* esto es exclusivo descripcion primera seccion */
+.seccio1 span{
+	color: white;
+}

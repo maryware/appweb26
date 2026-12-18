@@ -11,34 +11,35 @@
 	<main class="snap-container">
 		
 		<section class="seccio seccio1">
+			<iframe class="kuula" width="100%" height="100%" frameborder="0" allow="xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen scrolling="no" src="https://kuula.co/share/L2Yrh?logo=1&info=1&fs=1&vr=0&sd=1&autorotate=0.08&thumbs=1"></iframe>
+
 			<h1 class="titulo-seccio">TIMELINE TARRAGONA</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
-						<h5>titulo tgn-1</h5>
+						<h5>1900 — RAMBLA VELLA</h5>
 						<div class="tgn-1"></div>
-						<span>descrip</span>
+						<span class="span-tgn">A principis del segle XX, la Rambla Vella era un dels eixos urbans més representatius de Tarragona. L'antiga Rambla de Sant Carles reflectia una ciutat en transformació, amb edificis històrics, comerços, espais de passeig i una intensa activitat quotidiana. La imatge permet observar l'arquitectura de l'època i l'aspecte dels carrers abans de les grans transformacions urbanístiques del segle XX.</span>
 					</div>
 					<div class="item">
-						<h5>titulo tgn-2</h5>
+						<h5>1920 — ELS NANOS DE TARRAGONA</h5>
 						<div class="tgn-2"></div>
-						<span>descripcion imagen</span>
+						<span>Els Nanos formen part del patrimoni festiu i cultural més estimat de Tarragona. Aquestes figures, creades originalment l'any 1865 per l'escultor Bernat Verderol, representen personatges característics de la societat tarragonina del segle XIX. La fotografia mostra una de les expressions més representatives de la tradició festiva tarragonina.</span>
 					</div>
 					<div class="item">
-						<h5>titulo tgn-3</h5>
+						<h5>1950 — EL BALCÓ DEL MEDITERRANI</h5>
 						<div class="tgn-3"></div>
-						<span>dd'edifici conserva elements arquitectònics d'època medieval i moderna, com el pati interior, les escales i diferents sales decorades. Actualment forma part del Museu d'Història de Tarragona i permet descobrir com vivien les famílies benestants de la ciutat en altres èpoques.</span>
+						<span>El Balcó del Mediterrani és un dels miradors més emblemàtics de Tarragona. Situat al final de la Rambla Nova, ofereix una panoràmica privilegiada del litoral, el port i la costa mediterrània. La seva característica barana de ferro forjat, dissenyada per l'arquitecte Ramon Salas i Ricomà a finals del segle XIX, s'ha convertit en un element identificatiu de la ciutat.</span>
 					</div>
 					<div class="item">
-						<h5>titulo tgn-4</h5>
+						<h5>1990 — EL CARRER MAJOR</h5>
 						<div class="tgn-4"></div>
-						<span>descripcion imagen</span>
+						<span>El carrer Major, situat al cor de la Part Alta, és un dels carrers amb més història de Tarragona. El seu traçat està estretament vinculat a l'urbanisme de l'antiga Tàrraco i a l'evolució de la ciutat medieval. Al llarg dels segles ha estat un important centre de vida comercial, social i institucional. Durant els anys noranta, continuava mantenint el seu caràcter tradicional, amb edificis històrics I establiments comercials.</span>
 					</div>
 					<div class="item">
-						<h5>titulo tgn-5</h5>
+						<h5>2000 — EL PALAU DE CONGRESSOS</h5>
 						<div class="tgn-5"></div>
-						<span>descripcion imagen</span>
+						<span>El Palau Firal i de Congressos de Tarragona representa una nova etapa en el desenvolupament econòmic, cultural i institucional de la ciutat. Inaugurat l'any 1999, aquest equipament va néixer amb l'objectiu d'acollir congressos, reunions professionals, exposicions i esdeveniments culturals. </span>
 					</div>
 				</div>
 				
@@ -47,8 +48,7 @@
 
 		<section class="seccio seccio2">
 			<h1 class="titulo-seccio">GASTRONOMIA</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
 						<h5>titulo tgn-1</h5>
@@ -82,8 +82,7 @@
 
 		<section class="seccio seccio3">
 			<h1 class="titulo-seccio">PLAYAS TARRAGONA</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
 						<h5>titulo tgn-1</h5>
@@ -117,8 +116,7 @@
 
 		<section class="seccio seccio4">
 			<h1 class="titulo-seccio">PUERTO DE TARRAGONA</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
 						<h5>titulo tgn-1</h5>
@@ -152,8 +150,7 @@
 
 		<section class="seccio seccio5">
 			<h1 class="titulo-seccio">CASCO ANTIGUO</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
 						<h5>titulo tgn-1</h5>
@@ -187,8 +184,7 @@
 
 		<section class="seccio seccio6">
 			<h1 class="titulo-seccio">LIBRE TARRAGONA</h1>
-				<div class="snap-inter">
-					<h1>titulo-1</h1>
+				<div class="snap-intern">
 
 					<div class="item">
 						<h5>titulo libre-1</h5>
@@ -226,6 +222,29 @@
 
 
 	</main>
+	<script type="text/javascript">
+		
+		const interns = document.querySelectorAll(".snap-intern");
+
+interns.forEach(intern => {
+
+    const seccio = intern.closest(".seccio");
+
+    intern.addEventListener("scroll", () => {
+
+        if (intern.scrollTop > 1) {
+            seccio.classList.add("intern-actiu");
+            seccio.classList.add("kuula-actiu");
+        } else {
+            seccio.classList.remove("intern-actiu");
+            seccio.classList.remove("kuula-actiu");
+        }
+
+    });
+
+});
+
+	</script>
 
 </body>
 </html>
